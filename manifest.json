@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "New Futgg Tool - Advanced Panel",
+  "version": "9.6",
+  "description": "Extension complète pour exclure et gérer les filtres sur Fut.gg",
+  "permissions": ["storage", "scripting", "activeTab", "tabs"],
+  "host_permissions": ["https://www.fut.gg/*"],
+  
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  },
+  
+  "action": {
+    "default_icon": {
+      "16": "icon.png",
+      "48": "icon.png",
+      "128": "icon.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://www.fut.gg/*"],
+      "js": ["content.js"],
+      "type": "module"
+    }
+  ]
+}
